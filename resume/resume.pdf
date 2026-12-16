@@ -1,0 +1,79 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 5027 >>
+stream
+0.094 0.082 0.165 rg 0 682 612 110 re f
+0.545 0.361 0.965 rg 0 678 612 4 re f
+BT /F2 24 Tf 1.000 1.000 1.000 rg 1 0 0 1 44 745 Tm (AARAV SHARMA) Tj ET
+BT /F1 11 Tf 0.790 0.710 0.990 rg 1 0 0 1 44 723 Tm (Frontend Developer | Web Developer  \(MCA Graduate & MERN Stack Intern\)) Tj ET
+BT /F1 9 Tf 0.840 0.840 0.900 rg 1 0 0 1 44 700 Tm (Bengaluru, India  |  aarav.sharma@example.com  |  github.com/aaravsharma-dev  |  linkedin.com/in/aaravsharma-dev) Tj ET
+BT /F2 11 Tf 0.420 0.160 0.850 rg 1 0 0 1 44 648 Tm (PROFESSIONAL SUMMARY) Tj ET
+0.850 0.820 0.960 RG 1.0 w 44 643 m 568 643 l S
+BT /F1 10 Tf 0.120 0.130 0.180 rg 1 0 0 1 44 626 Tm (Motivated MCA graduate and Frontend / Web Developer with hands-on MERN stack internship experience.) Tj ET
+BT /F1 10 Tf 0.120 0.130 0.180 rg 1 0 0 1 44 612 Tm (Skilled in building responsive, accessible, high-performance web interfaces using HTML5, CSS3, Vanilla JS,) Tj ET
+BT /F1 10 Tf 0.120 0.130 0.180 rg 1 0 0 1 44 598 Tm (React.js, PHP, and MySQL. Passionate about clean UI/UX architecture and modern web standards.) Tj ET
+BT /F2 11 Tf 0.420 0.160 0.850 rg 1 0 0 1 44 576 Tm (TECHNICAL SKILLS) Tj ET
+0.850 0.820 0.960 RG 1.0 w 44 571 m 568 571 l S
+BT /F1 10 Tf 0.120 0.130 0.180 rg 1 0 0 1 44 554 Tm (Frontend:  HTML5, CSS3 \(Flexbox & Grid\), JavaScript \(ES6+\), React.js, Bootstrap) Tj ET
+BT /F1 10 Tf 0.120 0.130 0.180 rg 1 0 0 1 44 540 Tm (Backend & DB:  PHP, MySQL, Node.js, Express.js, MongoDB, Python, REST APIs) Tj ET
+BT /F1 10 Tf 0.120 0.130 0.180 rg 1 0 0 1 44 526 Tm (Tools & Workflow:  Git, GitHub, VS Code, Chrome DevTools, Responsive Web Design) Tj ET
+BT /F2 11 Tf 0.420 0.160 0.850 rg 1 0 0 1 44 504 Tm (EXPERIENCE) Tj ET
+0.850 0.820 0.960 RG 1.0 w 44 499 m 568 499 l S
+BT /F2 10.5 Tf 0.120 0.130 0.180 rg 1 0 0 1 44 482 Tm (MERN Stack Development Intern  -  NovaTech Digital Labs) Tj ET
+BT /F1 9.5 Tf 0.400 0.420 0.480 rg 1 0 0 1 442 482 Tm (Jan 2026 - Jun 2026) Tj ET
+BT /F1 9.8 Tf 0.120 0.130 0.180 rg 1 0 0 1 52 467 Tm (- Built responsive React.js UI components and RESTful API integrations for internal analytics tools.) Tj ET
+BT /F1 9.8 Tf 0.120 0.130 0.180 rg 1 0 0 1 52 453.5 Tm (- Improved dashboard render performance by 28% via modular state design and asset optimization.) Tj ET
+BT /F1 9.8 Tf 0.120 0.130 0.180 rg 1 0 0 1 52 440.0 Tm (- Collaborated using Git branching workflows, pull requests, and agile sprint reviews.) Tj ET
+BT /F2 10.5 Tf 0.120 0.130 0.180 rg 1 0 0 1 44 420.5 Tm (Technical Lead - Web Coding Club  -  Christ Academy & RVITM) Tj ET
+BT /F1 9.5 Tf 0.400 0.420 0.480 rg 1 0 0 1 442 420.5 Tm (2023 - 2024) Tj ET
+BT /F1 9.8 Tf 0.120 0.130 0.180 rg 1 0 0 1 52 405.5 Tm (- Mentored 40+ BCA and MCA students in HTML5, CSS3, JavaScript, and responsive layout design.) Tj ET
+BT /F1 9.8 Tf 0.120 0.130 0.180 rg 1 0 0 1 52 392.0 Tm (- Organized hands-on hackathons and UI debugging sessions.) Tj ET
+BT /F2 11 Tf 0.420 0.160 0.850 rg 1 0 0 1 44 370.5 Tm (KEY PROJECTS) Tj ET
+0.850 0.820 0.960 RG 1.0 w 44 365.5 m 568 365.5 l S
+BT /F2 10 Tf 0.120 0.130 0.180 rg 1 0 0 1 44 348.5 Tm (DevPulse - Developer Analytics Dashboard  [HTML5, CSS3, JavaScript]) Tj ET
+BT /F1 9.6 Tf 0.120 0.130 0.180 rg 1 0 0 1 52 335.5 Tm (- Responsive glassmorphic metrics dashboard with interactive filters, charts, and theme persistence.) Tj ET
+BT /F2 10 Tf 0.120 0.130 0.180 rg 1 0 0 1 44 320.5 Tm (NovaMart - E-Commerce Storefront  [HTML5, CSS3, JS, PHP, MySQL]) Tj ET
+BT /F1 9.6 Tf 0.120 0.130 0.180 rg 1 0 0 1 52 307.5 Tm (- Full-stack online store featuring dynamic catalog filtering, cart management, and MySQL checkout.) Tj ET
+BT /F2 10 Tf 0.120 0.130 0.180 rg 1 0 0 1 44 292.5 Tm (TaskFlow Pro - Collaborative Kanban App  [React.js, Node.js, MongoDB]) Tj ET
+BT /F1 9.6 Tf 0.120 0.130 0.180 rg 1 0 0 1 52 279.5 Tm (- Sprint board with drag-and-drop task cards, priority tags, and persistent team workflow state.) Tj ET
+BT /F2 10 Tf 0.120 0.130 0.180 rg 1 0 0 1 44 264.5 Tm (SkyCast & CodeBrief - Dev Utility Hub  [HTML5, CSS3, JavaScript, REST APIs]) Tj ET
+BT /F1 9.6 Tf 0.120 0.130 0.180 rg 1 0 0 1 52 251.5 Tm (- Productivity app combining 7-day weather forecasts, focus timer, and quick code snippets.) Tj ET
+BT /F2 11 Tf 0.420 0.160 0.850 rg 1 0 0 1 44 230.5 Tm (EDUCATION) Tj ET
+0.850 0.820 0.960 RG 1.0 w 44 225.5 m 568 225.5 l S
+BT /F2 10.2 Tf 0.120 0.130 0.180 rg 1 0 0 1 44 208.5 Tm (Master of Computer Applications \(MCA\)  -  RV Institute of Technology & Management) Tj ET
+BT /F1 9.5 Tf 0.400 0.420 0.480 rg 1 0 0 1 468 208.5 Tm (2024 - 2026) Tj ET
+BT /F1 9.5 Tf 0.120 0.130 0.180 rg 1 0 0 1 52 195.5 Tm (CGPA: 8.9 / 10  |  Coursework: Web Engineering, DBMS, Data Structures, Cloud Computing) Tj ET
+BT /F2 10.2 Tf 0.120 0.130 0.180 rg 1 0 0 1 44 179.5 Tm (Bachelor of Computer Applications \(BCA\)  -  Christ Academy Institute) Tj ET
+BT /F1 9.5 Tf 0.400 0.420 0.480 rg 1 0 0 1 468 179.5 Tm (2021 - 2024) Tj ET
+BT /F1 9.5 Tf 0.120 0.130 0.180 rg 1 0 0 1 52 166.5 Tm (CGPA: 8.6 / 10  |  Coursework: Web Technologies, OOP, MySQL, Software Engineering) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+5475
+%%EOF
